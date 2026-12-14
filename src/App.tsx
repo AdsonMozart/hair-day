@@ -1,13 +1,13 @@
 
-import './App.css'
+import Text from './components/text'
 
 function App() {
 
   return (
     <>
-      <p>
+      <Text className="text-4xl">
         Adson Mozart
-      </p>
+      </Text>
     </>
   )
 }
