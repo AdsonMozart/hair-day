@@ -14,7 +14,8 @@
     "class-variance-authority": "^0.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "vite-plugin-svgr": "^5.2.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
