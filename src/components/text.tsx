@@ -29,10 +29,10 @@ interface TextProps extends VariantProps<typeof textVariants> {
     children: React.ReactNode;
 }
 
-export default function Text({as, variant, className, children, ...props} : TextProps) {
+export default function Text({as, family, variant, className, children, ...props} : TextProps) {
     return React.createElement(
         as = "span",
-        {className: textVariants({ variant, className }), ...props},
+        {className: textVariants({ family, variant, className }), ...props},
         children
     )
 }
